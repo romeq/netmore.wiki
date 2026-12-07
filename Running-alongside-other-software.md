@@ -39,6 +39,7 @@ What it checks:
 | logrotate | another config that also rotates NetMore's files (logrotate stops on duplicates); NetMore's config removed |
 | Log shippers | a shipper configured for NetMore's events whose service user cannot read them |
 | systemd | a full copy of the unit in `/etc/systemd/system` that shadows the installed one |
+| Web frontend (`make install-web`) | a missing `netmore-readers` group, or no ACL that lets it read `/var/lib/netmore` (`systemd-tmpfiles` did not run, or the file system has no POSIX ACLs) |
 | NetMore's own files | `/etc/netmore`, `netmore.yaml` or `netmore.env` owned or writable by anyone but root (the configuration names commands root runs); `netmore.env` or `netmore.yaml` readable by other users; an upgrade that failed or was refused |
 
 Inside a container (Docker, a Kubernetes pod) the host's services are out of sight, so

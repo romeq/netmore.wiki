@@ -90,8 +90,8 @@ processes, denies writable-executable memory and filters system calls.
 
 **ACLs.** The event store's file system needs POSIX ACLs: ext4, xfs and btrfs have them;
 ZFS needs `zfs set acltype=posixacl`. Without them `make install-web` says it could not
-grant access, and the frontend shows no events. Add an admin to `netmore-readers` to let
-them read the store without `sudo`.
+grant access, the frontend shows no events, and `netmore doctor` warns. Add an admin to
+`netmore-readers` to let them read the store without `sudo`.
 
 **Serving on a VPN address** as well:
 

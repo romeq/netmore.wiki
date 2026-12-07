@@ -178,7 +178,7 @@ work; they are read when the `ban.` keys are unset.
 |---|---|---|
 | `enabled` | `false` | ban through a CrowdSec Local API |
 | `credentials` | – | machine credentials file (keys `url`, `login`, `password`) from `cscli machines add netmore --auto -f /etc/netmore/crowdsec.yaml`; not the agent's `local_api_credentials.yaml` |
-| `url` | `http://127.0.0.1:8080` | the LAPI; overrides the file's URL |
+| `url` | the file's `url`, else `http://127.0.0.1:8080` | the LAPI; overrides the file's URL |
 | `login`, `password` | – | instead of a credentials file; override the file's |
 | `ca_file` | – | trust a private CA |
 | `insecure_skip_verify` | `false` | skip TLS certificate verification |
